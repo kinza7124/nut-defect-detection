@@ -1,0 +1,10 @@
+torch>=1.13
+torchvision>=0.14
+opencv-python
+Pillow
+streamlit
+scikit-learn
+matplotlib
+tqdm
+albumentations
+numpy
